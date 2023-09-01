@@ -1,0 +1,3 @@
+The goal is to have a story with entirely generated locations, based on a prompt of the player's choice.
+
+For now, The Prancing Llama has generated locations. If you step outside, south from the entrance, the description for that location and additional connected locations will be generated. Deciphering the right exits to use can be tricky (for now), but in theory it will generate locations indefinitely.
