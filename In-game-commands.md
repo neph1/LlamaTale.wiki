@@ -11,3 +11,7 @@ In The Prancing Llama, every character has an alias based on their description t
 If you want to talk to him, you can type: `say old man: what you want to say` . And he will respond to that.
 
 To attack something, you similarly use: `attack giant rat`
+
+Another useful command if you find something is: `take item_name`
+
+Then, if that happens to be a weapon, a new command is: `wield weapon_name`
