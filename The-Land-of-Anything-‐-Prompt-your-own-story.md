@@ -10,3 +10,7 @@ Inspired by AiDungeon, this lets you create you create your own adventure, where
 You will meet interesting characters, explore new locations, maybe fight some mobs.
 
 * * This is under active development (as is everything LlamaTale), and more features are coming. * *
+
+A fitting quote from one of the characters I met while testing (with gpt-3-turbo):
+
+_Elysia with her delicate petal wings, considers for a moment, and then kindly offers her advice to Test character. She says, ’In your quest for adventure, remember to always stay true to your heart and be open to the unexpected. Delphinia is a realm filled with magical possibilities, where the most extraordinary experiences often come from the simplest of encounters. Embrace the friendships you make along the way, for they will be your greatest strength. And above all, have faith in your own abilities and the power of hope. With these guiding you, you will surely find the courage to face any challenge that comes your way. May your journey be filled with wonder and discovery, brave traveler.’_
