@@ -11,3 +11,5 @@ That is what you'll see when you 'look' in a room.
 `"age":" "`,
  and `"occupation":"  "`
 are also supported. But occupation doesn't do anything, right now.
+
+`{"description": "", "appearance": "", "age": "", "race":"", "occupation":"", "name": "", "personality": "", "aliases":[]}`
