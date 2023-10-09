@@ -12,4 +12,5 @@ That is what you'll see when you 'look' in a room.
  and `"occupation":"  "`
 are also supported. But occupation doesn't do anything, right now.
 
+Template:
 `{"description": "", "appearance": "", "age": "", "race":"", "occupation":"", "name": "", "personality": "", "aliases":[]}`
