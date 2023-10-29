@@ -4,11 +4,11 @@ To save, type 'save_story' in the command prompt.
 
 Currently it saves:
 
-    Locations,
-    Zones,
-    NPCs,
-    Items,
-    Story background info.
+* Locations,
+* Zones,
+* NPCs,
+* Items,
+* Story background info.
 
 There are still several states that aren't saved, like memories and ongoing story info, dialogues, etc.
 
