@@ -11,3 +11,5 @@ Welcome to the LlamaTale wiki!
 [The Land of Anything - Prompt your own story](https://github.com/neph1/LlamaTale/wiki/The-Land-of-Anything-%E2%80%90-Prompt-your-own-story)
 
 [Save and Load](https://github.com/neph1/LlamaTale/wiki/Save-and-Load-a-world)
+
+[Configure LLM]https://github.com/neph1/LlamaTale/wiki/Configure-LLM-settings
