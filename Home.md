@@ -12,4 +12,4 @@ Welcome to the LlamaTale wiki!
 
 [Save and Load](https://github.com/neph1/LlamaTale/wiki/Save-and-Load-a-world)
 
-[Configure LLM]https://github.com/neph1/LlamaTale/wiki/Configure-LLM-settings
+[Configure LLM](https://github.com/neph1/LlamaTale/wiki/Configure-LLM-settings)
