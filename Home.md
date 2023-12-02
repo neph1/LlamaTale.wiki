@@ -15,3 +15,5 @@ Welcome to the LlamaTale wiki!
 [Configure LLM](https://github.com/neph1/LlamaTale/wiki/Configure-LLM-settings)
 
 [Configure llama.cpp](https://github.com/neph1/LlamaTale/wiki/Configuring-llama.cpp-server)
+
+[Configure kobold cpp](https://github.com/neph1/LlamaTale/wiki/Configure-kobold-cpp)
