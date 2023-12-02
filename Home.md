@@ -6,8 +6,6 @@ Welcome to the LlamaTale wiki!
 
 [Creating a character and loading it](https://github.com/neph1/LlamaTale/wiki/Creating-a-character)
 
-[OpenAI backend](https://github.com/neph1/LlamaTale/wiki/OpenAI-backend)
-
 [The Land of Anything - Prompt your own story](https://github.com/neph1/LlamaTale/wiki/The-Land-of-Anything-%E2%80%90-Prompt-your-own-story)
 
 [Save and Load](https://github.com/neph1/LlamaTale/wiki/Save-and-Load-a-world)
@@ -17,3 +15,5 @@ Welcome to the LlamaTale wiki!
 [Configure llama.cpp](https://github.com/neph1/LlamaTale/wiki/Configuring-llama.cpp-server)
 
 [Configure kobold cpp](https://github.com/neph1/LlamaTale/wiki/Configure-kobold-cpp)
+
+[Configure OpenAI as backend](https://github.com/neph1/LlamaTale/wiki/OpenAI-backend)
