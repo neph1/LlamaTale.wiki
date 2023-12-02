@@ -13,3 +13,5 @@ Welcome to the LlamaTale wiki!
 [Save and Load](https://github.com/neph1/LlamaTale/wiki/Save-and-Load-a-world)
 
 [Configure LLM](https://github.com/neph1/LlamaTale/wiki/Configure-LLM-settings)
+
+[Configure llama.cpp](https://github.com/neph1/LlamaTale/wiki/Configuring-llama.cpp-server)
