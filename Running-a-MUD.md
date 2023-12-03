@@ -1,5 +1,11 @@
 This feature has not been extensively tested in LlamaTale, but here are the basics:
 
+Make sure MUD is supported by the story (in the storyconfig.json):
+
+`"supported_modes": [`
+        `"MUD"`
+    `],`
+
 Run the story with:
 
 `python -m tale.main --game stories/(story_name)/ --mode mud`
