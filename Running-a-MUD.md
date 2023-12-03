@@ -1,4 +1,4 @@
-This feature has not been extensively tested in LlamaTale, but here's the basics:
+This feature has not been extensively tested in LlamaTale, but here are the basics:
 
 Run the story with:
 
