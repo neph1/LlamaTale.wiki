@@ -5,7 +5,7 @@ Inspired by AiDungeon, this lets you create you create your own adventure, where
 1. Press 'n' to not load a saved game
 1. You will be presented with a number of questions to guide the story generator
 1. In the end, a background story, a zone, and a location will be generated. This can take several minutes depending on your backend.
-1. Currently, they're vapor saving isn't possible. So enjoy the moment :)
+1. Save a world you like with 'save_story'
 
 You will meet interesting characters, explore new locations, maybe fight some mobs.
 
