@@ -25,3 +25,5 @@ Advanced:
 [Be a Game Master](https://github.com/neph1/LlamaTale/wiki/Be-a-Game-Master)
 
 [Running a MUD](https://github.com/neph1/LlamaTale/wiki/Running-a-MUD)
+
+[Creating stories](https://github.com/neph1/LlamaTale/wiki/I-want-to-make-a-story-of-my-own)
