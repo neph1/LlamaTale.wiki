@@ -27,3 +27,5 @@ Advanced:
 [Running a MUD](https://github.com/neph1/LlamaTale/wiki/Running-a-MUD)
 
 [Creating stories](https://github.com/neph1/LlamaTale/wiki/I-want-to-make-a-story-of-my-own)
+
+[Generating avatars for NPCS (Stable-Diffusion)](https://github.com/neph1/LlamaTale/wiki/Generating-avatars-for-NPCs-(Stable-Diffusion))
