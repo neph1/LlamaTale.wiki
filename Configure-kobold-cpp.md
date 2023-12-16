@@ -5,3 +5,5 @@
 * `BACKEND: "kobold_cpp"`
 
 If you want to change any generation settings, the game will use `DEFAULT_BODY` (and sometimes, still, `GENERATION_BODY`)
+
+When using kobold cpp, I always seem to get better results using the standard prompts: `### Instruction:` and `### Response:\n`
