@@ -7,3 +7,7 @@ So a config would look like:
 Developing other generators:
 
 If you would like to add functionality for other generators, such as ComfyUI or stable-horde, look at the files `base_gen.py` and `automatic1111.py` in the `image_gen` folder. The class should be named the same as the file containing it (but upper case is OK) and it should extend `ImageGeneratorBase`. Then, it should hopefully be as simple as using it in the story config.
+
+To generate images you will need a few more requirements. I didn't put them in requirements.txt since only a minority will do this.
+
+`pip install pillow`
