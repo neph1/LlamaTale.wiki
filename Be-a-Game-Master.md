@@ -16,3 +16,7 @@ There are some commands you can do beyond normal player commands that will affec
     `!set_description what new_description`
 
     what can be anything
+
+* 'Set goal'. Set the goal for an autonomous NPC. Only viable if 'autonomous' = True
+
+    `!set_goal who new_goal`
