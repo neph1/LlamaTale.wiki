@@ -20,3 +20,7 @@ There are some commands you can do beyond normal player commands that will affec
 * 'Set goal'. Set the goal for an autonomous NPC. Only viable if 'autonomous' = True
 
     `!set_goal who new_goal`
+
+* 'Create Item'. Adds an item to the current location. It will first search among 'catalogue' items for the story to see if it can instantiate an existing type. Failing that, it will try to parse the type among existing item classes (Food, Health, Wearable, Weapon, etc), or just create a generic Item, if it fails that.
+
+    `!create_item type/class name description`
