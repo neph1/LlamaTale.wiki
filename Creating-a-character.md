@@ -14,3 +14,17 @@ are also supported. But occupation doesn't do anything, right now.
 
 Template:
 `{"description": "", "appearance": "", "age": "", "race":"", "occupation":"", "name": "", "personality": "", "aliases":[]}`
+
+You can break out what they're wearing with:
+`"wearing":"comma separated list of items"`
+
+Likewise you can define something to wield (no stats for now): `"wielding":"what"`
+
+You can define a 'voice' for the npc with:
+`"example_dialogue":"Inspiration things they might say. Separate each line with '\n\n'"`
+
+Characters can have more options to choose from and act more independently with:
+`autonomous=true` (defaults to false)
+
+Autonomous npc's can output what they think:
+`output_thoughts=true` (defaults to false)
