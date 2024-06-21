@@ -2,4 +2,6 @@ Dungeons are basically more constrained 'Anything' stories, with more focus on c
 
 After some initial prompts, a dungeon layout of interconnected locations is generated. The locations can have doors, and the doors may be locked (so keys are also present). Items are strewn throughout the dungeon, and mobs will spawn (and respawn.
 
+A dungeon boss will be present on the final (5th level).
+
 To start a new dungeon: `python -m stories.dungeon.story`
