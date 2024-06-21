@@ -20,8 +20,6 @@ Advanced:
 
 [Creating a character and loading it](https://github.com/neph1/LlamaTale/wiki/Creating-a-character)
 
-[The Land of Anything - Prompt your own story](https://github.com/neph1/LlamaTale/wiki/The-Land-of-Anything-%E2%80%90-Prompt-your-own-story)
-
 [Save and Load](https://github.com/neph1/LlamaTale/wiki/Save-and-Load-a-world)
 
 [Be a Game Master](https://github.com/neph1/LlamaTale/wiki/Be-a-Game-Master)
@@ -31,3 +29,11 @@ Advanced:
 [Creating stories](https://github.com/neph1/LlamaTale/wiki/I-want-to-make-a-story-of-my-own)
 
 [Generating avatars for NPCS (Stable-Diffusion)](https://github.com/neph1/LlamaTale/wiki/Generating-avatars-for-NPCs-(Stable-Diffusion))
+
+Story types:
+
+Basic or hybrid dynamic stories
+
+[The Land of Anything - Prompt your own story](https://github.com/neph1/LlamaTale/wiki/The-Land-of-Anything-%E2%80%90-Prompt-your-own-story)
+
+[Dungeons](https://github.com/neph1/LlamaTale/wiki/Dungeons)
