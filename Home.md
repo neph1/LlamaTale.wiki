@@ -32,7 +32,7 @@ Advanced:
 
 Story types:
 
-Basic or hybrid dynamic stories
+Basic or hybrid dynamic stories (see the Prancing Llama for example)
 
 [The Land of Anything - Prompt your own story](https://github.com/neph1/LlamaTale/wiki/The-Land-of-Anything-%E2%80%90-Prompt-your-own-story)
 
