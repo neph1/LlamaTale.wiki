@@ -24,7 +24,10 @@ You can define a 'voice' for the npc with:
 `"example_dialogue":"Inspiration things they might say. Separate each line with '\n\n'"`
 
 Characters can have more options to choose from and act more independently with:
-`autonomous=true` (defaults to false)
+`autonomous=True` (defaults to false)
 
 Autonomous npc's can output what they think:
-`output_thoughts=true` (defaults to false)
+`output_thoughts=True` (defaults to false)
+
+If you want them to follow you when loaded, set:
+`follower=True`
