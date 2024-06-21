@@ -30,6 +30,8 @@ Advanced:
 
 [Generating avatars for NPCS (Stable-Diffusion)](https://github.com/neph1/LlamaTale/wiki/Generating-avatars-for-NPCs-(Stable-Diffusion))
 
+[Teaming up with NPCs](https://github.com/neph1/LlamaTale/wiki/Teaming-up-with-NPCs)
+
 Story types:
 
 Basic or hybrid dynamic stories (see the Prancing Llama for example)
