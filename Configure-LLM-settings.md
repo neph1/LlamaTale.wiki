@@ -13,6 +13,9 @@ There are three types of settings sent to the LLM, depending on what it's suppos
 Llama 3 is very resistant to other templates than its own. To make it work, replace the USER_START and USER_END with this:
 
 `SYSTEM_START: '<|begin_of_text|><|eot_id|><|start_header_id|>system<|end_header_id|>\n\n'`
+
 `USER_START: '<|eot_id|><|start_header_id|>user<|end_header_id|>\n\n'`
+
 `USER_END: <|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n'`
+
 `PROMPT_END: '<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n'`
