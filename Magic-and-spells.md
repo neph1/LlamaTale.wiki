@@ -12,6 +12,8 @@ Target is required (in most cases) and should be a Living in the same location.
 
 For now I've added the 'heal' spell to players in The Prancing Llama, and all spells to Anything and Dungeon stories. Check the init_player method of those if you want to add spells to your custom stories.
 
+Magic points will replenish automatically over time.
+
 Example:
 
 `cast_heal elid`
