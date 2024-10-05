@@ -18,6 +18,8 @@ Getting started guides:
 
 [Magic and spells](https://github.com/neph1/LlamaTale/wiki/Magic-and-spells)
 
+[Sneak and rogue skills](https://github.com/neph1/LlamaTale/wiki/Sneak-and-rogue-skills)
+
 Advanced:
 
 [Creating a character and loading it](https://github.com/neph1/LlamaTale/wiki/Creating-a-character)
