@@ -16,6 +16,8 @@ Getting started guides:
 
 [Streaming responses](https://github.com/neph1/LlamaTale/wiki/Streaming-responses)
 
+[Combat](https://github.com/neph1/LlamaTale/wiki/Combat)
+
 [Magic and spells](https://github.com/neph1/LlamaTale/wiki/Magic-and-spells)
 
 [Sneak and rogue skills](https://github.com/neph1/LlamaTale/wiki/Sneak-and-rogue-skills)
