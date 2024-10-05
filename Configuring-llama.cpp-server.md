@@ -14,5 +14,3 @@ or if you want to use OAI like interface(legacy):
 * `BACKEND: "openai"`
 
 The game will be using `OPENAI_BODY` if you want to change any message settings, not `DEFAULT_BODY`
-
-Important: To be able to use json grammar with this setup, you need a llama.cpp version that has this commit: https://github.com/ggerganov/llama.cpp/pull/4294/commits/7870c8292ff524fe412537e15114ab533214ce89 (It was added 231203)
