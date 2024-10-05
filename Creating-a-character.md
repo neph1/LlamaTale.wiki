@@ -32,5 +32,5 @@ Autonomous npc's can output what they think:
 If you want them to follow you when loaded, set:
 `follower=True`
 
-LlamaTale can generate some basic skills, spells and equipment for them. It is based on their 'occupation'. Some examples that will trigger this are: 'soldier', 'barkeep', 'peasant', 'healer', 'wizard', 'guard', 'ranger', 'hunter', 'thief', 'rogue', 'villager'
-Also add 'parse_occupation=True'
+LlamaTale can generate some basic skills, spells and equipment for them. It is based on their `occupation`. Some examples that will trigger this are: 'soldier', 'barkeep', 'peasant', 'healer', 'wizard', 'guard', 'ranger', 'hunter', 'thief', 'rogue', 'villager'
+Also add `parse_occupation=True`
