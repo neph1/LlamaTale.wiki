@@ -24,7 +24,7 @@ Getting started guides:
 
 Advanced:
 
-[Creating a character and loading it](https://github.com/neph1/LlamaTale/wiki/Creating-a-character)
+[Creating an npc and loading it](https://github.com/neph1/LlamaTale/wiki/Creating-a-character)
 
 [Save and Load](https://github.com/neph1/LlamaTale/wiki/Save-and-Load-a-world)
 
