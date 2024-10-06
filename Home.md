@@ -22,6 +22,8 @@ Getting started guides:
 
 [Sneak and rogue skills](https://github.com/neph1/LlamaTale/wiki/Sneak-and-rogue-skills)
 
+[Shops and traders](https://github.com/neph1/LlamaTale/wiki/Shops-and-Traders)
+
 Advanced:
 
 [Creating an npc and loading it](https://github.com/neph1/LlamaTale/wiki/Creating-a-character)
