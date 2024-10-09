@@ -10,7 +10,7 @@ Getting started guides:
 
 [Configure kobold cpp as backend](https://github.com/neph1/LlamaTale/wiki/Configure-kobold-cpp)
 
-[Configure OpenAI as backend](https://github.com/neph1/LlamaTale/wiki/OpenAI-backend)
+[Configure OpenAI as backend](https://github.com/neph1/LlamaTale/wiki/Configure-OpenAI-as-backend)
 
 [In game commands](https://github.com/neph1/LlamaTale/wiki/In-game-commands)
 
