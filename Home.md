@@ -40,6 +40,8 @@ Advanced:
 
 [Teaming up with NPCs](https://github.com/neph1/LlamaTale/wiki/Teaming-up-with-NPCs)
 
+[Remote usage](https://github.com/neph1/LlamaTale/wiki/Remote-usage)
+
 Story types:
 
 Basic or hybrid dynamic stories (see the Prancing Llama for example)
