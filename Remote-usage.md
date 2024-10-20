@@ -1,0 +1,1 @@
+If you want to access LlamaTale outside of your local network, and don't want to expose your machine to the internet, it's currently possible to do so using the [LlamaTale-DiscordBot](https://github.com/neph1/LlamaTale-DiscordBot) project.
