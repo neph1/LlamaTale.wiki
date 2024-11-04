@@ -4,4 +4,8 @@
 * `ENDPOINT: "/api/v1/generate"`
 * `BACKEND: "kobold_cpp"`
 
+If you use a password to secure your api, you can define it in the config with:
+
+`API_PASSWORD: "your_password"`
+
 If you want to change any generation settings, the game will use `DEFAULT_BODY` (and sometimes, still, `GENERATION_BODY`)
