@@ -1,8 +1,9 @@
-By default it uses KoboldCpp, but if you're feeling adventurous you can change llm_config.yaml in the tale/ folder to another one.
+By chance, you already have a supported backend. Either kobold.cpp or an openai api compatible (which means most) LLM server will* work. Select your preference in llm_config.yaml and then configure the backend in one of the backend_*.yaml files.
+Regarding openai api's, backend_llama_cpp.yaml is probably most suited if you're running local, while backend_openai.yaml is if you're using openai actual.
 
-* Get and install KoboldCpp: https://github.com/LostRuins/koboldcpp/releases (There is also support for OpenAI api)
-Download a suitable llm model for koboldcpp. I recommend llama-2-7b-chat-codeCherryPop.ggmlv3.q5_K_M(https://huggingface.co/TokenBender/llama2-7b-chat-hf-codeCherryPop-qLoRA-merged), a 7b model which is both fast and very accurate (relatively speaking) when generating JSON.
+*No guarantees.
 
+* Python required. Either 3.8 or 3.10 minimum.
 * Download repo, either with `git clone git@github.com:neph1/LlamaTale.git` or as a zip. Master branch should be stable.
 * Run `pip install -r requirements.txt`
 * Start your backend, KoboldCpp or OpenAI compatible. (port 5001 by default, or change in llm_config.yaml)
