@@ -20,3 +20,8 @@ Then define `custom_resources = True` in the story_config
 All stories extending JsonStory have the option of day and night cycles.
 Set day_night = true in the StoryConfig
 The story will now have self.day_cycle object which can have observers (listeners) for when the time of day changes (dawn, day, dusk, night, midnight)
+
+
+### Custom items and wearables
+
+You can define items and wearables in the `catalogue` object in `world.json`. See how other items are defined in the `items` folder.
