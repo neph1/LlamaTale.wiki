@@ -8,6 +8,7 @@ Regarding openai api's, backend_llama_cpp.yaml is probably most suited if you're
 * Run `pip install -r requirements.txt`
 * Start your backend, KoboldCpp or OpenAI compatible. (port 5001 by default, or change in llm_config.yaml)
 * Start the demo with  `python -m stories.prancingllama.story`
+* To use browser mode, add `-w`
 
 Optional:
 
