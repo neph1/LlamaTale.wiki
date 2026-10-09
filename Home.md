@@ -42,6 +42,8 @@ Advanced:
 
 [Remote usage](https://github.com/neph1/LlamaTale/wiki/Remote-usage)
 
+[MCP Server](https://github.com/neph1/LlamaTale/wiki/MCP-Server-%E2%80%90-Story-creation)
+
 Story types:
 
 Basic or hybrid dynamic stories (see the Prancing Llama for example)
