@@ -16,7 +16,7 @@ Example:
 If you're planning on building something with multiple zones, I recommend laying out the zones first, due to the coordinate system, to make sure they get spaced out properly. Then add locations.
 As usual, your mileage may vary depending on model used. A small model has no issues chunking out location descriptions or characters, but will probably struggle with spatial awareness when layout out zones.
 
-Caveat:
-Due to the current implementation, it will save a new story to the parent folder of LlamaTale. I'll get around to fixing absolute saving paths.
-
-If you can't connect with the address "127.0.0.1", try "localhost"
+Notes:
+* Due to the current implementation, it will save a new story to the parent folder of LlamaTale. I'll get around to fixing absolute saving paths.
+* If you can't connect with the address "127.0.0.1", try "localhost"
+* I haven't tried if you can play it meanwhile you're editing it this way.
