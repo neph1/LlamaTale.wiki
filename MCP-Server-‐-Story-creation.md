@@ -19,3 +19,4 @@ As usual, your mileage may vary depending on model used. A small model has no is
 Caveat:
 Due to the current implementation, it will save a new story to the parent folder of LlamaTale. I'll get around to fixing absolute saving paths.
 
+If you can't connect with the address "127.0.0.1", try "localhost"
