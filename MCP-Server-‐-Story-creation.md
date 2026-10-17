@@ -8,7 +8,7 @@ You can also load an existing story and continue working on it together with the
 Use the `--mcp` flag to start the game together with the mcp server.
 
 Example:
-`python -m stories.prancingllama.story --mcp`
+`python -m stories.empty_story.story --mcp`
 
 <img width="999" height="646" alt="Screenshot from 2026-10-07 18-54-28" src="https://github.com/user-attachments/assets/52050ebc-f902-448a-84a1-b83da0028575" />
 
