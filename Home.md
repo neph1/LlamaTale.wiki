@@ -42,7 +42,9 @@ Advanced:
 
 [Remote usage](https://github.com/neph1/LlamaTale/wiki/Remote-usage)
 
-[MCP Server](https://github.com/neph1/LlamaTale/wiki/MCP-Server-%E2%80%90-Story-creation)
+[MCP server](https://github.com/neph1/LlamaTale/wiki/MCP-Server-%E2%80%90-Story-creation)
+
+[Docker support](https://github.com/neph1/LlamaTale/wiki/Docker)
 
 Story types:
 
